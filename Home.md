@@ -1,4 +1,4 @@
-## Plan for Lab Schedule (discussed on 11/1)
+## Plan for Lab Schedule (discussed on 11/1, all attended)
   ### Task lists
   1. Have the Figma design completed by 11/6
      - 4 individual pages (assigned to every member)
