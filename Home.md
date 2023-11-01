@@ -13,3 +13,12 @@
   1. Put everything together by 11/17
      - Page contents
      - Page redirection
+  ### Things talked about
+  - Decided the website design, how each page should look like
+  - Started on Figma
+  - Have the storyboard completed
+  - Tasks and schedule
+  - Tool we will be using:
+     - Heroku
+     - Figma
+     - Python
