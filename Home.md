@@ -17,6 +17,7 @@
   - Decided the website design, how each page should look like
   - Started on Figma
   - Have the storyboard completed
+  [[https://github.com/xinyi-yuan/SD_Lab3/blob/main/Storyboard.jpg]]
   - Tasks and schedule
   - Tool we will be using:
      - Teams
