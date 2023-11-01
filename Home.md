@@ -1,5 +1,5 @@
-# Plan for Lab Schedule (discussed on 11/1)
-## Task lists
+## Plan for Lab Schedule (discussed on 11/1)
+### Task lists
 - [ ] Have the Figma design completed by 11/6
   - [ ] Home page
 - [ ] Make the website public by 11/6
