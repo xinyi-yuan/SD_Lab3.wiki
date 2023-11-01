@@ -19,6 +19,8 @@
   - Have the storyboard completed
   - Tasks and schedule
   - Tool we will be using:
+     - Teams
+     - Github
      - Heroku
      - Figma
-     - Python
+     - Python?
