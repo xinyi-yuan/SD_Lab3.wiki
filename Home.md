@@ -17,7 +17,6 @@
   - Decided the website design, how each page should look like
   - Started on Figma
   - Have the storyboard completed
-  
   - Tasks and schedule
   - Tool we will be using:
      - Teams
