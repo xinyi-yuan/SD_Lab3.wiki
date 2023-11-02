@@ -1,1 +1,1 @@
-# Welcome to SD_Lab3 wiki!
+Welcome to SD_Lab3 wiki!
