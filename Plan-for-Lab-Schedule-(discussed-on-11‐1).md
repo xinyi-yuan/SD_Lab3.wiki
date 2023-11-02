@@ -1,4 +1,4 @@
-  ### Things talked about
+  ## Things talked about
   - Decided the website design, how each page should look like
   - Started on Figma
   - Have the storyboard completed
@@ -10,7 +10,7 @@
      - Heroku
      - Figma
      - Python?
-  ### Task lists
+  ## Task lists
   1. Have the Figma design completed by 11/6
      - 4 individual pages (assigned to every member)
      - Sign in page (assigned to Xinyi)
