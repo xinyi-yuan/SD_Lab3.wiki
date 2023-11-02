@@ -1,4 +1,16 @@
 ## Plan for Lab Schedule (discussed on 11/1)
+  ### Things talked about
+  - Decided the website design, how each page should look like
+  - Started on Figma
+  - Have the storyboard completed
+  [[https://github.com/xinyi-yuan/SD_Lab3/blob/main/Storyboard.jpg]]
+  - Tasks and schedule
+  - Tool we will be using:
+     - Teams
+     - Github
+     - Heroku
+     - Figma
+     - Python?
   ### Task lists
   1. Have the Figma design completed by 11/6
      - 4 individual pages (assigned to every member)
@@ -13,15 +25,4 @@
   1. Put everything together by 11/17
      - Page contents
      - Page redirection
-  ### Things talked about
-  - Decided the website design, how each page should look like
-  - Started on Figma
-  - Have the storyboard completed
-  [[https://github.com/xinyi-yuan/SD_Lab3/blob/main/Storyboard.jpg]]
-  - Tasks and schedule
-  - Tool we will be using:
-     - Teams
-     - Github
-     - Heroku
-     - Figma
-     - Python?
+  
