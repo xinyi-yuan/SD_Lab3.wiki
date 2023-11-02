@@ -1,4 +1,3 @@
-## Plan for Lab Schedule (discussed on 11/1)
   ### Things talked about
   - Decided the website design, how each page should look like
   - Started on Figma
