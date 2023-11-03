@@ -1,0 +1,1 @@
+- [x] Template app deployed to Heroku (Nov 2)
