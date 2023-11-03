@@ -1,1 +1,2 @@
-- [x] Template app deployed to Heroku (Nov 2)
+- [x] Template app deployed to Heroku (Xinyi Nov 2)
+- [x] Finished Home Page design on Figma (Xinyi Nov 2)
