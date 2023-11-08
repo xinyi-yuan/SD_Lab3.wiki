@@ -1,4 +1,5 @@
 ### Xinyi, Nathan, Hannah attended
+# [Click Me to See Temporary website](https://greeting-c13897974ba0.herokuapp.com/hello)
 ## Instruction for setup
    - To login into heroku, use <heroku login>
    - For staging changes in PyCharm, use <git add . > command
