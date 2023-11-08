@@ -11,4 +11,4 @@
    - To open the website, use [**heroku open**]
  
 ## To see website 
-   - run <flask run>
+   - run <**flask run**>
