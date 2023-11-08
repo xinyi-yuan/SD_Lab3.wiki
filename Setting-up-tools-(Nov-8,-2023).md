@@ -1,6 +1,7 @@
 ### Xinyi, Nathan, Hannah attended
 # [Click Me to See Temporary website](https://greeting-c13897974ba0.herokuapp.com/hello)
 ## Instruction for setup
+   - To see the website layout on local host, run <**flask run**>
    - To login into heroku, use <**heroku login**>
    - For staging changes in PyCharm, use <**git add . >** command
    - For commit to git, use <**git commit -m "message for this commit"**>
