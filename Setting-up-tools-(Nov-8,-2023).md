@@ -3,7 +3,7 @@
 ## Helpful Commands
    - To see the website layout on local host, run <**flask run**>
    - To login into heroku, use <**heroku login**>
-   - For staging changes in PyCharm, use <**git add . >** command
+   - For adding changes in PyCharm, use <**git add . >** command
    - For commit to git, use <**git commit -m "message for this commit"**>
    - For pushing to git, use <**git push [remoteName]**>
      - To check remoteList, use <**git remote -v**>
