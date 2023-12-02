@@ -21,7 +21,7 @@
   1. Make the website public by 11/6
   1. Each individual page complete by 11/15
   1. User page (sign in, sign up, sign out) complete by 11/15
-  1. Put everything together by 11/17
+  1. Put everything together by 11/22
      - Page contents
      - Page redirection
   
